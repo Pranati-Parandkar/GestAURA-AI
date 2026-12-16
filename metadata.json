@@ -1,0 +1,6 @@
+{
+  "name": "GestureFlow AI",
+  "description": "AI-powered touchless computer control dashboard with live webcam hand landmark tracking, operating modes, and modular Python WebSocket bridge.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

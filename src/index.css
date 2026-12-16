@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --ink: #1e1726;
+    --ink-muted: #4b3f57;
+    /* 4-Palette Vibrant Color Tokens */
+    --pal-teal: #3e9693;
+    --pal-coral: #d45242;
+    --pal-lime: #d5e03b;
+    --pal-magenta: #ce267d;
+    --pal-green: #428346;
+    --pal-gold: #f0c419;
+    --pal-blue: #358fc9;
+    --pal-purple: #8e52a6;
+    --pal-orange: #ec9c1f;
+    --pal-pink: #e06b8f;
+    --pal-emerald: #3ba84d;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4ece1;
+    background-image:
+      radial-gradient(rgba(62, 150, 147, 0.16) 1.5px, transparent 1.5px),
+      radial-gradient(rgba(206, 38, 125, 0.12) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Vibrant Color-Blocked Cartoon Card */
+.doodle-card {
+  background-color: #ffffff;
+  border: 2.5px solid #1e1726;
+  border-radius: 22px;
+  box-shadow: 5px 5px 0px #1e1726;
+}
+
+.doodle-card-sm {
+  background-color: #ffffff;
+  border: 2px solid #1e1726;
+  border-radius: 16px;
+  box-shadow: 3.5px 3.5px 0px #1e1726;
+}
+
+/* Tactile Pressable Cartoon Button */
+.doodle-btn {
+  border: 2px solid #1e1726;
+  box-shadow: 3px 3px 0px #1e1726;
+  transition: transform 140ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 140ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    filter 140ms ease;
+}
+
+.doodle-btn:hover:not(:disabled) {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 4.5px 4.5px 0px #1e1726;
+  filter: brightness(1.04);
+}
+
+.doodle-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #1e1726;
+}
+
+.doodle-btn:disabled {
+  box-shadow: none;
+  opacity: 0.55;
+}
+
+/* Chunky Vibrant Cartoon Range Slider */
+input[type="range"].gf-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #3e9693 0%, #358fc9 50%, #8e52a6 100%);
+  border: 2px solid #1e1726;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].gf-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f0c419;
+  border: 2.5px solid #1e1726;
+  box-shadow: 2px 2px 0px #1e1726;
+  transition: transform 160ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+input[type="range"].gf-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.16) rotate(-8deg);
+  background: #d5e03b;
+}
+
+input[type="range"].gf-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f0c419;
+  border: 2.5px solid #1e1726;
+  box-shadow: 2px 2px 0px #1e1726;
+}
+
+/* Vibrant Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #efe5d8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8e52a6;
+  border: 2px solid #efe5d8;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ce267d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
